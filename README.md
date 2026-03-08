@@ -1,31 +1,35 @@
-##DESCRIPTION
+## DESCRIPTION
 
 This project is about collecting a user`s name and age using a HTLM Form
 
 
-#What it contains:
+# What it contains:
 
--Saves data using local storage
+- Saves data using local storage
 
--Displays a personalized greeting
+- Displays a personalized greeting
 
--Calculates age in months
+- Calculates age in months
 
--Shows messages based on age
+- Shows messages based on age
 
--Displays motivational quotes using a loop
-
-
-#TECHNOLOGIES USED:
-
-*HTML
-
-*CSS JavaScript
+- Displays motivational quotes using a loop
 
 
-#DEPLOYMENT:
+# TECHNOLOGIES USED:
+
+* HTML
+
+* CSS JavaScript
+
+
+# DEPLOYMENT:
 
 -GitHub Pages
+
+# Author:
+
+Natasha Bolyn
 
 
 
